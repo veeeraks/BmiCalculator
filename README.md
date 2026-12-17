@@ -48,6 +48,7 @@ Height is converted from centimeters to meters before calculating the result.
 3. Allow Gradle to sync.
 4. Run the application on an Android emulator or a physical Android device.
 
-## Purpose
+
+###Purpose
 
 This application was created as an exercise to practice Android development with Kotlin and Jetpack Compose, particularly using ViewModel to separate UI components from application logic.
